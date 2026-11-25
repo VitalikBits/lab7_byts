@@ -14,6 +14,14 @@
 		A1FBE1C730B6D9910090B984 /* lab7_bytsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1C630B6D9910090B984 /* lab7_bytsTests.swift */; };
 		A1FBE1D130B6D9910090B984 /* lab7_bytsUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1D030B6D9910090B984 /* lab7_bytsUITests.swift */; };
 		A1FBE1D330B6D9910090B984 /* lab7_bytsUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1D230B6D9910090B984 /* lab7_bytsUITestsLaunchTests.swift */; };
+		A1FBE1E230B6DB060090B984 /* APODDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1E130B6DB060090B984 /* APODDetailView.swift */; };
+		A1FBE1E430B6DB200090B984 /* APODEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1E330B6DB200090B984 /* APODEntry.swift */; };
+		A1FBE1E630B6DB300090B984 /* APODFileStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1E530B6DB300090B984 /* APODFileStore.swift */; };
+		A1FBE1E830B6DB670090B984 /* APODViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1E730B6DB670090B984 /* APODViewModel.swift */; };
+		A1FBE1EA30B6DBFF0090B984 /* NASAAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1E930B6DBFF0090B984 /* NASAAPIService.swift */; };
+		A1FBE1EC30B6DC620090B984 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1EB30B6DC620090B984 /* SettingsView.swift */; };
+		A1FBE1F030B6E2130090B984 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1EF30B6E2130090B984 /* NotificationManager.swift */; };
+		A1FBE1F430B6E3DF0090B984 /* NotificationSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FBE1F330B6E3DF0090B984 /* NotificationSettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +52,14 @@
 		A1FBE1CC30B6D9910090B984 /* lab7_bytsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = lab7_bytsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1FBE1D030B6D9910090B984 /* lab7_bytsUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = lab7_bytsUITests.swift; sourceTree = "<group>"; };
 		A1FBE1D230B6D9910090B984 /* lab7_bytsUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = lab7_bytsUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		A1FBE1E130B6DB060090B984 /* APODDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APODDetailView.swift; sourceTree = "<group>"; };
+		A1FBE1E330B6DB200090B984 /* APODEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APODEntry.swift; sourceTree = "<group>"; };
+		A1FBE1E530B6DB300090B984 /* APODFileStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APODFileStore.swift; sourceTree = "<group>"; };
+		A1FBE1E730B6DB670090B984 /* APODViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APODViewModel.swift; sourceTree = "<group>"; };
+		A1FBE1E930B6DBFF0090B984 /* NASAAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NASAAPIService.swift; sourceTree = "<group>"; };
+		A1FBE1EB30B6DC620090B984 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A1FBE1EF30B6E2130090B984 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		A1FBE1F330B6E3DF0090B984 /* NotificationSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationSettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,6 +114,14 @@
 				A1FBE1B730B6D98F0090B984 /* ContentView.swift */,
 				A1FBE1B930B6D9910090B984 /* Assets.xcassets */,
 				A1FBE1BB30B6D9910090B984 /* Preview Content */,
+				A1FBE1E130B6DB060090B984 /* APODDetailView.swift */,
+				A1FBE1E330B6DB200090B984 /* APODEntry.swift */,
+				A1FBE1E530B6DB300090B984 /* APODFileStore.swift */,
+				A1FBE1E730B6DB670090B984 /* APODViewModel.swift */,
+				A1FBE1E930B6DBFF0090B984 /* NASAAPIService.swift */,
+				A1FBE1EB30B6DC620090B984 /* SettingsView.swift */,
+				A1FBE1EF30B6E2130090B984 /* NotificationManager.swift */,
+				A1FBE1F330B6E3DF0090B984 /* NotificationSettingsView.swift */,
 			);
 			path = lab7_byts;
 			sourceTree = "<group>";
@@ -257,7 +281,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A1FBE1E430B6DB200090B984 /* APODEntry.swift in Sources */,
+				A1FBE1EC30B6DC620090B984 /* SettingsView.swift in Sources */,
 				A1FBE1B830B6D98F0090B984 /* ContentView.swift in Sources */,
+				A1FBE1F030B6E2130090B984 /* NotificationManager.swift in Sources */,
+				A1FBE1F430B6E3DF0090B984 /* NotificationSettingsView.swift in Sources */,
+				A1FBE1E830B6DB670090B984 /* APODViewModel.swift in Sources */,
+				A1FBE1E630B6DB300090B984 /* APODFileStore.swift in Sources */,
+				A1FBE1E230B6DB060090B984 /* APODDetailView.swift in Sources */,
+				A1FBE1EA30B6DBFF0090B984 /* NASAAPIService.swift in Sources */,
 				A1FBE1B630B6D98F0090B984 /* lab7_bytsApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
